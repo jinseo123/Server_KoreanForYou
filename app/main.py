@@ -10,7 +10,7 @@ from app.core.config import settings
 from app.core.database import init_db
 from app.api.v1.api import api_router
 
-
+#####
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """애플리케이션 시작/종료 시 실행되는 함수"""
