@@ -12,6 +12,8 @@ from app.schemas.scenario import (
 )
 
 
+print("hello!")
+
 class ScenarioService:
     def __init__(self, db: Session):
         self.db = db
